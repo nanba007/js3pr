@@ -1,1 +1,1 @@
-# perordis
+# percentage and discount
